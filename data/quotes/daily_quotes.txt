@@ -2146,3 +2146,4 @@
 [2026-12-02 12:41:07] Good code is its own best documentation. - Steve McConnell
 [2026-12-02 15:06:01] Code is like humor. When you have to explain it, it's bad. - Cory House
 [2026-12-02 22:21:41] Code is like humor. When you have to explain it, it's bad. - Cory House
+[2026-12-03 02:46:20] It's not a bug – it's an undocumented feature. - Anonymous
