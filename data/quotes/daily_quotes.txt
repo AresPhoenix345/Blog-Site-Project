@@ -2163,3 +2163,4 @@
 [2026-12-06 15:37:14] Simplicity is the ultimate sophistication. - Leonardo da Vinci
 [2026-12-06 20:32:00] The best error message is the one that never shows up. - Thomas Fuchs
 [2026-12-06 22:04:15] The best way to predict the future is to implement it. - Alan Kay
+[2026-12-07 02:02:44] It's not a bug – it's an undocumented feature. - Anonymous
