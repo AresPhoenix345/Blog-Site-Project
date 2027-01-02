@@ -2286,3 +2286,4 @@
 [2027-01-01 18:25:19] The most damaging phrase in the language is 'We've always done it this way!' - Grace Hopper
 [2027-01-01 21:28:44] Good code is its own best documentation. - Steve McConnell
 [2027-01-02 06:16:26] Good code is its own best documentation. - Steve McConnell
+[2027-01-02 16:59:42] The best error message is the one that never shows up. - Thomas Fuchs
